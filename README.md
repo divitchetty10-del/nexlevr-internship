@@ -5,6 +5,7 @@ Eight quests across three levels, completed progressively as each brief unlocks.
 | Level | Quest | Project |
 | --- | --- | --- |
 | 1 | 1 | [Responsive Nexlevr footer](level-1/quest-01-footer/) |
+| 1 | 2 | [Nexlevr link-in-bio](level-1/quest-02-link-in-bio/) |
 
 Future quest folders will be added when their briefs unlock.
 

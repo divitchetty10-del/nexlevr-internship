@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+body { margin: 0; background: #090909; color: #f4f0ed; font-family: Arial, Helvetica, sans-serif; -webkit-font-smoothing: antialiased; }
+.ambient { position: absolute; z-index: -1; inset: 0; pointer-events: none; background: radial-gradient(ellipse 550px 380px at 50% -100px, #c2262640, transparent), radial-gradient(#ffffff07 1px, transparent 1px); background-size: auto, 24px 24px; mask-image: linear-gradient(black, transparent 85%); }
+.link-card { transition: transform 180ms ease, border-color 180ms ease, background 180ms ease, box-shadow 180ms ease; }
+.link-card:hover { transform: translateY(-2px); border-color: #ff6262; background: #211818; box-shadow: 0 8px 30px #0005; }
+.link-card.featured:hover { background: #d92a2a; }
+a:focus-visible { outline: 3px solid #fff; outline-offset: 5px; }
+::selection { background: #ed3434; color: white; }
+@media (prefers-reduced-motion: reduce) { .link-card { transition: none; } .link-card:hover { transform: none; } }
