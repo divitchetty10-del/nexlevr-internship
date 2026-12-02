@@ -1,0 +1,5 @@
+[
+  { "id": "DEMO-2026-001", "recipient": "Alex Morgan", "program": "Web Development Internship", "level": "Builder", "issuedOn": "2026-11-20", "issuer": "Nexlevr Internship Project — Demo Registry", "demo": true },
+  { "id": "DEMO-2026-002", "recipient": "Sam Rivera", "program": "UI/UX Design Internship", "level": "Builder", "issuedOn": "2026-11-24", "issuer": "Nexlevr Internship Project — Demo Registry", "demo": true },
+  { "id": "DEMO-2026-003", "recipient": "Jordan Lee", "program": "AI & Automation Internship", "level": "Rookie", "issuedOn": "2026-11-28", "issuer": "Nexlevr Internship Project — Demo Registry", "demo": true }
+]
