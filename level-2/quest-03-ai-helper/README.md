@@ -4,7 +4,7 @@ A Nexlevr-themed FAQ assistant using a real browser-side transformer model. No p
 
 ## How it works
 
-The browser downloads the quantized `onnx-community/all-MiniLM-L6-v2-ONNX` model through Hugging Face Transformers.js. A Web Worker computes normalized sentence embeddings for the FAQ questions and the user's question, compares their similarity, and returns the matching FAQ answer verbatim with a source link. Weak or ambiguous matches get an explicit unknown response. This is AI-powered semantic retrieval, not a generative chatbot. It does not invent new wording or follow conversation history.
+The browser downloads the quantized `Xenova/all-MiniLM-L6-v2` model through Hugging Face Transformers.js. A Web Worker computes normalized sentence embeddings for the FAQ questions and the user's question, compares their similarity, and returns the matching FAQ answer verbatim with a source link. Weak or ambiguous matches get an explicit unknown response. This is AI-powered semantic retrieval, not a generative chatbot. It does not invent new wording or follow conversation history.
 
 The app is built with Next.js, React and Tailwind. Model inference runs using WebAssembly on the visitor's device. Questions are not sent to a model API or saved by this application. The model and runtime are downloaded from external hosts, which receive ordinary asset requests. Initial loading depends on connection and device speed; compatible browser caches can make later use faster.
 

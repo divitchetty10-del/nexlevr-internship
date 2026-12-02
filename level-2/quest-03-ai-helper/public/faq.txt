@@ -11,7 +11,7 @@ Can I use an AI assistant for these projects?
 Yes. The section-rebuild quest explicitly asks you to use an AI assistant, and the prompt-log quest asks you to document your prompts, what the AI got wrong, and how you fixed it. Review and test the code, and describe the AI assistance honestly in your submissions.
 Source: Level 1, Quests 1 and 3
 
-What should I do after completing a quest?
+How do I submit my completed work and where should I email it after a quest?
 Meet the quest's win condition, post your work and tag Nexlevr, then email the work link to zenzhub2025@gmail.com. Include the live app and GitHub links when relevant. In this project, Instagram is the participant's chosen posting platform; it is not stated as the only permitted platform.
 Source: After each quest panel supplied by the participant
 

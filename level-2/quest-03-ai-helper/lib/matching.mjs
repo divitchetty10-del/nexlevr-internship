@@ -1,4 +1,4 @@
-export const MODEL = 'onnx-community/all-MiniLM-L6-v2-ONNX';
+export const MODEL = 'Xenova/all-MiniLM-L6-v2';
 export const UNKNOWN = "I don’t have a reliable answer to that in this FAQ. Try a question about the listed quests or submissions, or check with Nexlevr directly.";
 export function validateQuestion(value) {
   if (typeof value !== 'string' || value.trim().length < 3 || value.trim().length > 500) throw new Error('Please ask a question between 3 and 500 characters.');

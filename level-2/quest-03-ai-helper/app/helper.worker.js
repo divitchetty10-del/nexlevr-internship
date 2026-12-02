@@ -29,7 +29,8 @@ self.addEventListener('message', async event => {
     const output = await extractor(clean, { pooling: 'mean', normalize: true });
     const entry = rankMatches(output.tolist()[0], vectors, faq.entries);
     self.postMessage({ type: 'result', requestId, answer: entry?.answer || UNKNOWN, source: entry ? { id: entry.id, question: entry.question, reference: entry.source } : null });
-  } catch {
+  } catch (error) {
+    console.error('Browser AI initialization failed:', error instanceof Error ? error.message : 'Unknown model error');
     self.postMessage({ type: 'error', requestId, message: 'The browser AI could not load or run. Check your connection and retry, or read the FAQ below. A recent Chrome or Edge browser is recommended.' });
   }
 });
