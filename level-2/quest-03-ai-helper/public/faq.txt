@@ -1,0 +1,44 @@
+Nexlevr Internship — Project FAQ
+Updated: 2026-12-02
+
+Written by Divit Chetty with Codex assistance from the quest cards and submission instructions shared during this internship. This is a student project, not an official Nexlevr policy document. Check the current quest card if requirements change.
+
+How do I unlock the next quest?
+The internship is progress-based: later quests unlock as earlier quests are completed. Complete the current quest's win condition, follow the submission instructions, and use the Claim XP button on the internship page. The shared page says progress is saved on this device.
+Source: Internship progress page and participant-provided progression details
+
+Can I use an AI assistant for these projects?
+Yes. The section-rebuild quest explicitly asks you to use an AI assistant, and the prompt-log quest asks you to document your prompts, what the AI got wrong, and how you fixed it. Review and test the code, and describe the AI assistance honestly in your submissions.
+Source: Level 1, Quests 1 and 3
+
+What should I do after completing a quest?
+Meet the quest's win condition, post your work and tag Nexlevr, then email the work link to zenzhub2025@gmail.com. Include the live app and GitHub links when relevant. In this project, Instagram is the participant's chosen posting platform; it is not stated as the only permitted platform.
+Source: After each quest panel supplied by the participant
+
+What is the Nexlevr section-rebuild quest?
+Rebuild one section of nexlevr.app, such as the hero, a services card, or the footer, using Next.js and Tailwind with AI assistance. Keep it responsive down to phone width. The win condition is a deployed link and a GitHub repository containing the section. This quest awards 100 XP.
+Source: Level 1, Quest 1 card
+
+What does the link-in-bio page need?
+Build a small Nexlevr link-in-bio page with links to its website, WhatsApp channel, Instagram, LinkedIn, and GitHub. Use a dark background, red accents, and bold type. The win condition is a live page that works on mobile. This quest awards 100 XP.
+Source: Level 1, Quest 2 card
+
+What should my prompt log contain?
+Create a one-page log with at least five prompts and fixes from building either earlier Level 1 project. Record the prompts you gave the AI, what it got wrong, and how you fixed it. Mark later reconstructions or suggested prompts clearly so they are not presented as original messages. This quest awards 100 XP.
+Source: Level 1, Quest 3 card; attribution guidance used in this project
+
+What does the internship application tracker need?
+Build an application form, a database, and an admin view that lists applications by internship domain. The win condition is a deployed app where a new submission appears in the admin list. This quest awards 200 XP. The implementation in this repository also protects the admin data with a login.
+Source: Level 2, Quest 1 card and project implementation
+
+How should certificate lookup work?
+Build a page that checks a certificate ID against a JSON list through an API route, following the idea of nexlevr.app/verify. The live page must find a valid ID and reject a wrong one. This quest awards 200 XP. Our demo uses fictional records: DEMO-2026-001 matches, while DEMO-2026-999 does not. These are not official certificates.
+Source: Level 2, Quest 2 card and project demo records
+
+What is required for the AI helper quest?
+Add an AI helper to a Nexlevr page that answers internship questions from a short FAQ you write. The deliverables are a working helper and the FAQ it answers from. This quest awards 200 XP.
+Source: Level 2, Quest 3 card
+
+Are pay, deadlines, eligibility, or job offers confirmed here?
+No. The supplied quest cards do not establish a stipend or salary, application deadline, internship duration, eligibility rules, job guarantee, or certificate issuance policy. Ask Nexlevr directly or consult its current official instructions. This helper must not guess those details.
+Source: Limits of the source material provided for this project
