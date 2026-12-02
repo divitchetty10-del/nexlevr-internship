@@ -1,0 +1,3 @@
+import Link from 'next/link';
+import { Aperture } from 'lucide-react';
+export default function Shell({ children, admin = false }) { return <><header className="site-header"><Link className="brand" href="/"><Aperture aria-hidden="true" size={30}/><span>NEXLEVR<span className="red">.</span></span></Link><nav aria-label="Main"><Link className={!admin ? 'active' : ''} href="/">Apply</Link><Link className={admin ? 'active' : ''} href="/admin">Admin workspace</Link></nav></header>{children}<footer><span>Built to learn. Built to make an impact.</span><span>Internship project by Divit Chetty · Not the official application portal</span></footer></>; }
