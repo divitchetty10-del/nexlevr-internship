@@ -1,0 +1,25 @@
+{
+  "name": "nexlevr-intern-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "node --test tests/*.test.mjs",
+    "setup": "node --env-file=.env.local scripts/setup.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "better-auth": "^1.7.0",
+    "pg": "^8.16.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/postcss": "^4.0.0"
+  }
+}

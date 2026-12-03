@@ -1,0 +1,58 @@
+export const quests = [
+  [
+    "l1-q1",
+    1,
+    "Rebuild a Nexlevr section",
+    "Rebuild one section in Next.js and Tailwind. Submit a responsive live page and repository.",
+    100,
+  ],
+  [
+    "l1-q2",
+    1,
+    "Nexlevr link-in-bio page",
+    "Create a mobile-friendly page with Nexlevr’s website and social links.",
+    100,
+  ],
+  [
+    "l1-q3",
+    1,
+    "Prompt log",
+    "Document at least five prompts, mistakes, and fixes in a one-page log.",
+    100,
+  ],
+  [
+    "l2-q1",
+    2,
+    "Internship application tracker",
+    "Build a form, database, and admin list. Demonstrate a new application appearing in the admin view.",
+    200,
+  ],
+  [
+    "l2-q2",
+    2,
+    "Certificate lookup",
+    "Check IDs against JSON through an API route. Demonstrate valid and invalid IDs.",
+    200,
+  ],
+  [
+    "l2-q3",
+    2,
+    "AI helper for the internship",
+    "Build a working helper answering questions from your written FAQ.",
+    200,
+  ],
+  [
+    "l3-q1",
+    3,
+    "Nexlevr internal tool",
+    "Ship sign-in, a database, submissions, reviews, and progress. Track at least one intern end to end.",
+    300,
+  ],
+].map(([id, level, title, description, xp], i) => ({
+  id,
+  level,
+  title,
+  description,
+  xp,
+  position: i + 1,
+}));
