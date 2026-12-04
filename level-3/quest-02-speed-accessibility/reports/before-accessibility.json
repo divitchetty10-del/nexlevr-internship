@@ -1,0 +1,73 @@
+{
+  "axeVersion": "4.14.1",
+  "date": "2026-12-04T08:30:53.148Z",
+  "url": "https://nexlevr-intern-hub.vercel.app/",
+  "results": [
+    {
+      "name": "login-desktop",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 32
+    },
+    {
+      "name": "login-mobile",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 32
+    },
+    {
+      "name": "admin-dashboard",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 40
+    },
+    {
+      "name": "admin-dialog",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 30
+    },
+    {
+      "name": "admin-mobile",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 41
+    },
+    {
+      "name": "admin-overflow",
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "name": "intern-dashboard",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 32
+    },
+    {
+      "name": "intern-mobile",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 32
+    },
+    {
+      "name": "intern-overflow",
+      "width": 390,
+      "scrollWidth": 390
+    }
+  ]
+}

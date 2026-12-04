@@ -10,6 +10,7 @@ Eight quests across three levels, completed progressively as each brief unlocks.
 | 2 | 2 | [Certificate lookup](level-2/quest-02-certificate-lookup/) |
 | 2 | 3 | [AI internship helper and FAQ](level-2/quest-03-ai-helper/) |
 | 3 | 1 | [Intern Hub: submissions, reviews, and progress](level-3/quest-01-internal-tool/) |
+| 3 | 2 | [Intern Hub speed and accessibility audit](level-3/quest-02-speed-accessibility/) |
 
 Future quest folders will be added when their briefs unlock.
 

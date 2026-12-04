@@ -1,0 +1,14 @@
+{
+  "url": "https://nexlevr-intern-hub.vercel.app/",
+  "date": "2026-12-04T08:36:16.646Z",
+  "checks": [
+    "Anonymous login is server rendered and makes no dashboard request.",
+    "First keyboard stop skips directly to sign-in heading.",
+    "Valid session survives reload; dashboard still requires authentication.",
+    "Navigation announces current section and moves focus to main content.",
+    "Dialog traps Tab/Shift+Tab, Escape closes it, and focus returns to its trigger. No account created.",
+    "Dashboard fits 320px and 390px phone viewports.",
+    "Reduced-motion preference disables transitions.",
+    "Forged cookie cannot reveal dashboard data and falls back to sign-in."
+  ]
+}
